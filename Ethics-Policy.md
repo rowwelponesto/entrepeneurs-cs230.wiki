@@ -1,3 +1,7 @@
+## Our Principals
+
+Homework Hero aspires to develop its AI-driven tutoring service to support students in their academic journey. We are enthusiastic about the potential for of artificial intelligence, but we also realize that such advanced technology brings about important concerns that need to be acknowledge. As such, Homework Hero set out to establish our academic and technological responsibility by clearly and thoughtfully laying out our core values:
+
 ### Crowning Academic Integrity
 
 Using the power of AI, Homework Hero’s goal first and foremost is guiding students to the end of a homework problem without the practice of cheating. The bot aims to develop the student’s skills and comprehension by avoiding step-by-step copy solutions and rather providing guidance, explanations, and tailored assistance so that the student would reach a degree to which the bot is unneeded for solving problems.
