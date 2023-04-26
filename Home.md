@@ -1,0 +1,1 @@
+![Homework Hero Logo](https://cdn.discordapp.com/attachments/1078450357585326191/1081007025544253561/image.png)
