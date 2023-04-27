@@ -1,4 +1,6 @@
-## Our Vision
+# Homework Hero
+
+# Our Vision
 
 Our goal as a company is to not only provide students with a reliable on-demand tutoring service, but to also set a new standard in the Education Technology Sector
 
