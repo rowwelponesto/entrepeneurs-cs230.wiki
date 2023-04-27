@@ -1,3 +1,5 @@
+# Ethics Board Members
+
 ### Sal Khan
 
 ![khan](https://user-images.githubusercontent.com/111845475/234650131-792fd1de-3db3-4d8d-b76c-d8259a24b282.png)
