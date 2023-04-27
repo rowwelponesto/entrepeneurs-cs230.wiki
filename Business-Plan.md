@@ -88,7 +88,7 @@ Patrick Gatpandan is a student aiming for a Bachelor’s degree in computer scie
 
 # Our Strategy
 
-### Potential Competitors
+## Potential Competitors
 
 ChatGPT, our closest potential competitor, is a service that uses Generative AI to answer questions posed by its users in an instant message format.
 
@@ -96,12 +96,12 @@ What immediately occurred to us when looking at ChatGPT's entrance into the mark
 
 Homework Hero's success will depend on its ability to distinguish itself from ChatGPT's image of helping students cheat on exams and assignments rather than nurturing their learning, skill and concept development.
 
-### Objectives and Key Results (OKRs)
-> Have our Application be highly rated by potential consumers.
+## Objectives and Key Results (OKRs)
+### Have our Application be highly rated by potential consumers.
 1. Get a score that exceeds 8.5/10 combined for our Application’s feature set. The scoring system will be laid our in the Experiments section.
-> Establish partnerships with educational institutions all over the country.
+### Establish partnerships with educational institutions all over the country.
 1. By 3 years, partner with 25 colleges
 2. By 5 years, partner with 50 secondary level schools (high schools, middle schools)
-> Increase academic proficiency in HH-implemented institutions
+### Increase academic proficiency in HH-implemented institutions
 1. 0.5 increase in AP Scores
 2. 5% increase in test scores
