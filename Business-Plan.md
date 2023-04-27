@@ -97,11 +97,14 @@ What immediately occurred to us when looking at ChatGPT's entrance into the mark
 Homework Hero's success will depend on its ability to distinguish itself from ChatGPT's image of helping students cheat on exams and assignments rather than nurturing their learning, skill and concept development.
 
 ## Objectives and Key Results (OKRs)
-### Have our Application be highly rated by potential consumers.
+### O: Have our Application be highly rated by potential consumers.
+**Key Results**
 1. Get a score that exceeds 8.5/10 combined for our Application’s feature set. The scoring system will be laid our in the Experiments section.
-### Establish partnerships with educational institutions all over the country.
+### O: Establish partnerships with educational institutions all over the country.
+**Key Results**
 1. By 3 years, partner with 25 colleges
 2. By 5 years, partner with 50 secondary level schools (high schools, middle schools)
-### Increase academic proficiency in HH-implemented institutions
+### O: Increase academic proficiency in HH-implemented institutions
+**Key Results**
 1. 0.5 increase in AP Scores
 2. 5% increase in test scores
