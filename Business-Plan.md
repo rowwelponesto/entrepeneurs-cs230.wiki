@@ -51,7 +51,7 @@ The company could integrate Homework Hero AI into their courses, quizzes and pra
 
 ### ASU+GSV Summit
 
-The [https://www.asugsvsummit.com/](ASU+GSV Summit) is an annual conference by the Arizona State University and Global Silicon Valley. They focus in digital learning, and it would be a great opportunity to present our App and connect with the EdTech industry.
+The [ASU+GSV Summit](https://www.asugsvsummit.com/) is an annual conference by the Arizona State University and Global Silicon Valley. They focus in digital learning, and it would be a great opportunity to present our App and connect with the EdTech industry.
 
 ### SXSW EDU
 
