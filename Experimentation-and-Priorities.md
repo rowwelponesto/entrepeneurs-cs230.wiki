@@ -64,7 +64,7 @@ The survey pool of students will be asked:
 
 OKR 3 key results asks for an actual partnership with different institutions, so it cannot be directly used as the favorable outcome. Instead, the favorable outcome for this experiment will be a percentage of the survey pool saying "Yes" to these questions:
 1. 80%, or at least 160 of 200 teachers say "Yes" to Q1.
-2. 70%, or at least 350 of 500 students, say "Yes" to Q1.
+2. 85%, or at least 350 of 500 students, say "Yes" to Q1.
 3. 80%, or at least 400 of 500 students, say "Yes" to Q2.
 
 # Priorities
