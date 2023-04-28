@@ -6,8 +6,8 @@ An aggregate score out of 10 based on the scores given by each feature will be c
 The testers will be asked if they would recommend the product to others.
 
 Features that will be tested:
->AI generated video - out of 10
->AI generated explanation - out of 10
->Visual learning in the video - out of 10
->Database (given by other users) to generate repeated questions faster - out of 10
->AI generated voice - out of 10
+* AI generated video - out of 10
+* AI generated explanation - out of 10
+* Visual learning in the video - out of 10
+* Database (given by other users) to generate repeated questions faster - out of 10
+* AI generated voice - out of 10
