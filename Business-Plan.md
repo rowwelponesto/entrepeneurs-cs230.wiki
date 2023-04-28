@@ -23,7 +23,8 @@ We want to be a leader in Education Technology, harmonizing with other companies
 
 ## Co-marketing
 
-Homework Hero would go great with interpreting SparkNotes analyses for students who struggle with reading comprehension and writing. Desmos and Homework Hero would be used in tandem when answering students’ questions that require graphing or otherwise virtual representation of the problem at hand.
+Homework Hero would go great with interpreting SparkNotes analyses for students who struggle with reading comprehension and writing.
+Desmos and Homework Hero would be used in tandem when answering students’ questions that require graphing or otherwise virtual representation of the problem at hand.
 
 ## External Funding
 
