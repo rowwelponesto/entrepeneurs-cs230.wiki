@@ -25,7 +25,7 @@ Features that will be tested:
 
 To satisfy the key result, the aggregate score must exceed 8.5 / 10.
 
-For reflection, the survey pool will be asked where the software or user experience falls short. The Qualitative results will be reviewed by the Development team, consider their importance, and implement a fix where necessary.
+For reflection, the survey pool will be asked where the software or user experience falls short. They will also be asked what features they think Homework Hero may be missing. The Qualitative results will be reviewed by the Development team, consider their importance, and implement a fix where necessary.
 
 ### OKR 2: Experiment
 An experiment to determine the efficacy of Homework Hero in institutions that have implemented it as a Tutoring opportunity.
