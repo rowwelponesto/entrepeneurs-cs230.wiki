@@ -5,6 +5,8 @@
 Our Slogan:
 ### Your Personal Tutor on-demand
 
+Homework Hero, an AI tutor ready to teach students immediately, 24/7.
+
 # Our Team
 
 ### Rowwel Ponesto
