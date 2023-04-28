@@ -7,7 +7,9 @@ Using this screenshot, visual response of users could be analyzed easily. For a 
 
 Below are experiments that may be performed to check that Goals established by OKRs in the business plan are being met.
 
-# OKR 1: Experiment
+# Experimentation
+
+### OKR 1: Experiment
 An experiment to determine the aggregate rating of Homework Hero's feature set.
 
 A survey conducted with the help of 200 people to test out this product, 
