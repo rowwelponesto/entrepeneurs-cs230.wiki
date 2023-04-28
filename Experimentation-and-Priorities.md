@@ -2,11 +2,12 @@
 An experiment to determine the aggregate rating of Homework Hero's feature set.
 
 A survey conducted with the help of 200 people to test out this product, 
-This product is a 9.2/10 based on the scores given by each feature
-194/200 of the testers would recommend this product to others
-Features:
-AI generated video - 10
-AI generated explanation - 10
-Visual learning in the video - 10
-Database (given by other users) to generate repeated questions faster - 9
-AI generated voice - 7
+An aggregate score out of 10 based on the scores given by each feature will be calculated by taking the average of all the individual features listed below
+The testers will be asked if they would recommend the product to others.
+
+Features that will be tested:
+>AI generated video - out of 10
+>AI generated explanation - out of 10
+>Visual learning in the video - out of 10
+>Database (given by other users) to generate repeated questions faster - out of 10
+>AI generated voice - out of 10
