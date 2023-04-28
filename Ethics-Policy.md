@@ -1,4 +1,4 @@
-## Our Principles
+# Our Principles
 
 Homework Hero aspires to develop its AI-driven tutoring service to support students in their academic journey. We are enthusiastic about the potential for of artificial intelligence, but we also realize that such advanced technology brings about important concerns that need to be acknowledge. As such, Homework Hero set out to establish our academic and technological responsibility by clearly and thoughtfully laying out our ethical values:
 
