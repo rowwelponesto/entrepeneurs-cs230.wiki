@@ -80,6 +80,8 @@ Joseph Fujimoto is a student who is currently pursuing a Bachelor’s in Compute
 
 ### Ryan Jager
 
+![ryan](https://user-images.githubusercontent.com/111845475/235261226-f1845c1a-809d-48f6-aa96-8e85a8a82bb2.png)
+
 Ryan Jager is a second year computer science student at Cal State University East Bay he is working towards his bachelors. During his time at East Bay he noticed students had trouble with their homework and not all of them could afford a private tutor. With the recent rise in AI he came up with an idea for a solution. Make an ai tutor called Homework Hero to help students with their homework and tutor them at the same time. The goal wasn’t to give students easy answers to their homework but to help students understand the concepts to complete the homework and pass their classes as well. Using the experience and skill he learned in his computer science classes and implementing machine learning that he learned from participating in his school's clubs he set out to make an AI to accomplish this goal.
 
 ### Patrick Gatpandan
