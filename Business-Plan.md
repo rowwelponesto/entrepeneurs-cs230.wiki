@@ -110,7 +110,8 @@ Homework Hero's success will depend on its ability to distinguish itself from Ch
 1. Get a score that exceeds 8.5/10 combined for our Application’s feature set. The scoring system will be laid our in the Experiments section.
 ### O: Increase academic proficiency in HH-implemented institutions
 **Key Results**
-1. 0.5 increase in AP Scores
+1. 5% decrease in distribution for AP Score 1
+2. 3% decrease in distribution for AP Score 2
 2. 5% increase in test scores
 ### O: Establish partnerships with educational institutions all over the country.
 **Key Results**
