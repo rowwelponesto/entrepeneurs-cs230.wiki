@@ -23,6 +23,10 @@ Features that will be tested:
 * Database (given by other users) to generate repeated questions faster - out of 10
 * AI generated voice - out of 10
 
+To satisfy the key result, the aggregate score must exceed 8.5 / 10.
+
+For reflection, the survey pool will be asked where the software or user experience falls short. The Qualitative results will be reviewed by the Development team, consider their importance, and implement a fix where necessary.
+
 ### OKR 2: Experiment
 An experiment to determine the efficacy of Homework Hero in institutions that have implemented it as a Tutoring opportunity.
 
@@ -36,11 +40,30 @@ And 24 months after Homework Hero is implemented,
 3. The AP Exam grade distribution of core subjects
 4. The average of students' Final Exam grades for core subjects
 
-After this procedure, the data must be analyzed. Favorable results of the experiment are the following:
-* A decrease of 10% in distribution for AP Exam scores of 1 in core subjects
-* A decrease of 5% in distribution for AP Exam scores of 2 in core subjects
+After this procedure, the data must be analyzed.
+
+To satisfy the key results, favorable outcomes of the experiment are the following:
+* A decrease of 5% in distribution for AP Exam scores of 1 in core subjects
+* A decrease of 3% in distribution for AP Exam scores of 2 in core subjects
 * An increase of 5% in average Final Exam scores for core subjects
 
 ### OKR 3: Experiment
 An experiment to determine the viability of Homework Hero as a tutoring service in educational institutions.
 
+A survey of the following pool of people must be conducted:
+* 200 teachers and professors
+* 25 students from each grade from grade 9 through 12
+* 50 students from each year from first year college until fourth year of college
+
+The survey pool of teachers and professors will be asked:
+1. A yes or no question: Would an online Tutoring service, which allows students to learn concepts they may lack understanding of, and does not give them direct answers, be beneficial as a supplement teaching tool?
+
+The survey pool of students will be asked:
+1. A yes or no question: Do you have trouble finding a Tutor outside of school hours?
+2. A yes or no question: Would an online tutor, who responds to you immediately, 24/7, be beneficial to your learning?
+
+OKR 3 key results asks for an actual partnership with different institutions, so it cannot be directly used as the favorable outcome. Instead, the favorable outcome for this experiment will be a percentage of the survey pool saying "Yes" to these questions:
+1. 80%, or at least 160 of 200 teachers say "Yes" to Q1.
+2. 70%, or at least 350 of 500 students, say "Yes" to Q1.
+3. 80%, or at least 400 of 500 students, say "Yes" to Q2.
+ 
