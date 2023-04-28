@@ -112,7 +112,7 @@ Homework Hero's success will depend on its ability to distinguish itself from Ch
 **Key Results**
 1. 5% decrease in distribution for AP Score 1
 2. 3% decrease in distribution for AP Score 2
-2. 5% increase in test scores
+3. 5% increase in test scores
 ### O: Establish partnerships with educational institutions all over the country.
 **Key Results**
 1. By 3 years, partner with 25 colleges
