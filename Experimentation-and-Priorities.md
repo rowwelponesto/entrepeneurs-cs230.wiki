@@ -1,4 +1,5 @@
 # Website Prototype
+![Prototype](https://github.com/rowwelponesto/entrepeneurs-cs230/blob/main/Prototype_hh.jpg?raw=true)
 
 # OKR 1: Experiment
 An experiment to determine the aggregate rating of Homework Hero's feature set.
