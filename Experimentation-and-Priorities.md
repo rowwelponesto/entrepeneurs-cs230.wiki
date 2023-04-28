@@ -72,6 +72,6 @@ OKR 3 key results asks for an actual partnership with different institutions, so
 3. 80%, or at least 400 of 500 students, say "Yes" to Q2.
 
 # Priorities
-For the experience of the User, we believe that conducting Experiment 1 for OKR 1 should be tested first. The experience of the user, before any further development, should be considered in the base design of the product.
+For the experience of the User, we believe that Experiment 1 for OKR 1 should be tested first. The experience of the user, before any further development, should be considered in the base design of the product.
 
 The suggestions and qualitative results will be beneficial for making a good impression to the tutoring and education technology market.
