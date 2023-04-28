@@ -35,10 +35,12 @@ A data-collection procedure in 20 participating institutions that have offered H
 The institutions will provide, in the proper order:
 
 Before the implementation of Homework Hero as a Tutoring Service:
+
 1. The AP Exam grade distribution of core subjects
 2. The average of students' Final Exam grades for core subjects
 
 And 24 months after Homework Hero is implemented:
+
 3. The AP Exam grade distribution of core subjects
 4. The average of students' Final Exam grades for core subjects
 
