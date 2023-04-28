@@ -5,6 +5,8 @@ Below is a screenshot of the website that was easily be made using graphics or p
 
 Using this screenshot, visual response of users could be analyzed easily. For a more complex prototype (rendering typing, receiving the messages, switching between UI screens), one zero-cost method could be to use PowerPoint or Google Slides with different slides representing "screens" of the website linked together using the Hyperlink or Link feature that jumps to other slides when an element is clicked in the current slide. More ways to make a complex prototype is through using graphic design software like Adobe InDesign to interpret the user experience that the development team is aiming for.
 
+Below are experiments that may be performed to check that Goals established by OKRs in the business plan are being met.
+
 # OKR 1: Experiment
 An experiment to determine the aggregate rating of Homework Hero's feature set.
 
